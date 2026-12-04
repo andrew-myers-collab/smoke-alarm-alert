@@ -2,6 +2,8 @@
 
 # smokealert
 
+[![ci](https://github.com/andrew-myers-collab/smoke-alarm-alert/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/smoke-alarm-alert/actions/workflows/ci.yml)
+
 ## Problem
 
 A person who is deaf, hard of hearing, or a deep sleeper can miss the sound of a smoke alarm. `smokealert` listens for the temporal-three (T3) alarm pattern in sound. When it finds two T3 groups, it flashes a light and starts a bed shaker. It also finds the temporal-four (T4) carbon monoxide pattern. It is a supplement to listed smoke alarms only.
